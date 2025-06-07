@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.umizhang0910.restfulapitool
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
